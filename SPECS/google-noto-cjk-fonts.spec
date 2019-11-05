@@ -1,4 +1,4 @@
-%global commit0 32a5844539f2e348ed36b44e990f9b06d7fb89fe
+%global commit0 be6c059ac1587e556e2412b27f5155c8eb3ddbe6
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 %global fontname google-noto-cjk
@@ -12,8 +12,8 @@ supported for compatibility with CJK standards. \
 %{nil}
 
 Name:           google-noto-cjk-fonts
-Version:        20170602
-Release:        9%{?dist}
+Version:        20190416
+Release:        1%{?dist}
 Summary:        Google Noto Sans CJK Fonts
 
 License:        OFL
@@ -215,6 +215,10 @@ done
 
 
 %changelog
+* Wed May  8 2019 Peng Wu <pwu@redhat.com> - 20190416-1
+- Update to git commit be6c059
+- Resolves: #1702408
+
 * Tue Sep  4 2018 Peng Wu <pwu@redhat.com> - 20170602-9
 - Add BuildRequires python3-devel
 - Resolves: #1624469
